@@ -32,7 +32,8 @@ public class GxCore : ModuleRules
 				"EnhancedInput",
 				"GameplayTags",
 				"GameplayTasks",
-				"GameplayAbilities"
+				"GameplayAbilities",
+				"ModelViewViewModel"
 			}
 			);
 			
